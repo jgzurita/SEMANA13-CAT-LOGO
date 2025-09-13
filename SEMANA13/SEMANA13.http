@@ -1,0 +1,6 @@
+@SEMANA13_HostAddress = http://localhost:5098
+
+GET {{SEMANA13_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
